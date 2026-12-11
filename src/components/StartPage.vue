@@ -8,7 +8,7 @@ import hunaoLogo from '../assets/hunao_logo.png'
       <img :src="hunaoLogo" alt="狐闹法庭" class="hunao-logo"/>
     </div>
     <p class="start-title">你这不是狐闹嘛？</p>
-    <p class="start-hint">开庭准备中...</p>
+    <p class="start-hint">开庭准备中</p>
   </div>
   
 </template>
@@ -32,17 +32,15 @@ import hunaoLogo from '../assets/hunao_logo.png'
   display: flex;
   justify-content: center;
   align-items: center;
+  animation: fade-in 0.6s ease-out backwards;
 }
 
 .hunao-logo {
   display: block;
-  width: 160px;
-  margin: 0 auto;
-}
-
-.start-fox {
   width: 170px;
+  transform-origin: 50% 90%;
   filter: drop-shadow(0 12px 20px var(--shadow-fox));
+  animation: sway 3s ease-in-out infinite;
 }
 
 .start-title {
@@ -57,14 +55,9 @@ import hunaoLogo from '../assets/hunao_logo.png'
 }
 
 /* 入场动画 */
-.start > * {
+.start-title,
+.start-hint {
   animation: fade-in 0.6s ease-out backwards;
-}
-
-/* 狐狸缓慢呼吸 */
-.fox-stage {
-  animation: fade-in 0.6s ease-out backwards,
-             breathe 3s ease-in-out infinite;
 }
 
 @keyframes fade-in {
@@ -72,8 +65,21 @@ import hunaoLogo from '../assets/hunao_logo.png'
   to   { opacity: 1; transform: translateY(0); }
 }
 
-@keyframes breathe {
-  0%, 100% { transform: scale(1); }
-  50%      { transform: scale(1.03); }
+@keyframes sway {
+  0%, 100% { transform: rotate(-2deg) translateY(0); }
+  50%      { transform: rotate(2deg)  translateY(-4px); }
+}
+
+/* 省略循环 */
+.start-hint::after {
+  content: '...';
+  animation: dots 1.5s steps(4, end) infinite;
+}
+ 
+@keyframes dots {
+  0%   { content: ''; }
+  25%  { content: '.'; }
+  50%  { content: '..'; }
+  75%  { content: '...'; }
 }
 </style>
