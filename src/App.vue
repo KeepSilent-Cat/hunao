@@ -1,7 +1,7 @@
 <script setup>
-import HelloWorld from './components/HelloWorld.vue'
+import StartPage from './components/StartPage.vue'
 </script>
 
 <template>
-  <HelloWorld />
+  <StartPage />
 </template>

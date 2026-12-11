@@ -1,0 +1,15 @@
+/* 主题色板 */
+:root {
+  /* 雪狐白 */
+  --snow-bg:      #ffffff;
+  --snow-card:    #f7f8fa;
+  --snow-border:  #eceef1;
+
+  /* 强调色 */
+  --fox-accent:   #ff8c42;
+  --fox-accent-hover: #e67e22;
+
+  /* 文字 */
+  --ink-main:     #333333;
+  --ink-light:    #999999;
+}
