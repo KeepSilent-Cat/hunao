@@ -1,6 +1,7 @@
 <script setup>
 import { ref, onMounted } from 'vue'
-import StartPage from './components/StartPage.vue'
+import StartPage from './components/StartPage.vue' // 启动页
+import HomePage from './components/HomePage.vue'   // 首页
 
 const loading = ref(true)
 onMounted(() => {
@@ -10,5 +11,5 @@ onMounted(() => {
 
 <template>
   <StartPage v-if="loading"/>
-  <div v-else class="home">主页占位</div>
+  <HomePage v-else />
 </template>

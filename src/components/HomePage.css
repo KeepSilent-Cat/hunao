@@ -1,0 +1,156 @@
+.home {
+  min-height: 100vh;
+  padding: 20px;
+  background: var(--snow-bg);
+}
+
+.home-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  color: var(--ink-main);
+  margin-bottom: 20px;
+}
+
+.header-logo {
+  width: 28px;
+}
+
+.case-card {
+  background: var(--snow-bg);
+  border: 1px solid var(--snow-border);
+  border-radius: 16px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  box-shadow: 0 4px 20px var(--shadow-soft);
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.field-label {
+  font-size: 14px;
+  color: var(--ink-main);
+  font-weight: 500;
+}
+
+.field-input,
+.field-textarea {
+  border: 1px solid var(--snow-border);
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 15px;
+  color: var(--ink-main);
+  background: var(--snow-bg);
+  outline: none;
+  font-family: inherit;
+  resize: none;              /* 文本框不许拖拽改变大小 */
+}
+
+.field-input:focus,
+.field-textarea:focus {
+  border-color: var(--fox-accent);   /* 点进去时边框变橙色，提示"正在输入" */
+}
+
+.hunao_level-group {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.hunao_level-btn {
+  flex: 1 0 30%;
+  padding: 8px 0;
+  border: 1px solid var(--snow-border);
+  border-radius: 10px;
+  background: var(--snow-bg);
+  color: var(--ink-light);
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.hunao_level-btn.active {
+  border-color: var(--fox-accent);
+  color: var(--fox-accent);
+  font-weight: 600;
+}
+
+.submit-btn {
+  margin-top: 4px;
+  padding: 14px 0;
+  border: none;
+  border-radius: 12px;
+  background: var(--fox-accent);
+  color: var(--text-inverse);
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.submit-btn:hover {
+  background: var(--fox-accent-hover);
+}
+
+/* 证物区 */
+.evidence-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.evidence-item {
+  position: relative;
+  width: 72px;
+  height: 72px;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid var(--snow-border);
+}
+
+.evidence-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+ 
+.evidence-del {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  width: 18px;
+  height: 18px;
+  border: none;
+  border-radius: 50%;
+  background: var(--mask-dark);
+  color: var(--text-inverse);
+  font-size: 12px;
+  line-height: 18px;
+  cursor: pointer;
+  padding: 0;
+}
+ 
+.evidence-add {
+  width: 72px;
+  height: 72px;
+  border: 1px dashed var(--snow-border);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  color: var(--ink-light);
+  cursor: pointer;
+}
+ 
+.evidence-add:hover {
+  border-color: var(--fox-accent);
+  color: var(--fox-accent);
+}

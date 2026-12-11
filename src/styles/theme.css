@@ -16,4 +16,10 @@
   /* 阴影 */
   --shadow-soft:  rgba(0, 0, 0, 0.15);
   --shadow-fox:   rgba(51, 65, 85, 0.2);
+
+   /* 遮罩 */
+  --mask-dark:    rgba(0, 0, 0, 0.5);
+
+  /* 反白文字：用在强调色、深色遮罩等背景上 */
+  --text-inverse:  #ffffff;
 }

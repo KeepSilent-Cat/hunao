@@ -7,7 +7,7 @@ import hunaoLogo from '../assets/hunao_logo.png'
     <div class="hunaologo-stage">
       <img :src="hunaoLogo" alt="狐闹法庭" class="hunao-logo"/>
     </div>
-    <p class="start-title">你这不是狐闹嘛？</p>
+    <p class="start-title">你这不是狐闹吗？</p>
     <p class="start-hint">开庭准备中</p>
   </div>
   
